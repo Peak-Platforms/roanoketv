@@ -6,16 +6,16 @@
 <title>RoanokeTV · Live from Roanoke, Texas</title>
 <meta name="description" content="RoanokeTV is a community channel for Roanoke, Texas. Local people, local stories, live in the morning.">
 <meta name="theme-color" content="#16233F">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:title" content="RoanokeTV · Live from Roanoke, Texas">
 <meta property="og:description" content="A community channel for Roanoke, Texas. Local people, local stories.">
-<meta property="og:image" content="https://roanoketv.live/assets/apple-touch-icon.png">
+<meta property="og:image" content="https://roanoketv.live/apple-touch-icon.png">
 <style>
-@font-face{font-family:"Fraunces";font-weight:700;font-display:swap;src:url(assets/fraunces-700.woff2) format("woff2")}
-@font-face{font-family:"Fraunces";font-weight:600;font-display:swap;src:url(assets/fraunces-600.woff2) format("woff2")}
-@font-face{font-family:"Inter";font-weight:400;font-display:swap;src:url(assets/inter-400.woff2) format("woff2")}
-@font-face{font-family:"Inter";font-weight:600;font-display:swap;src:url(assets/inter-600.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-weight:700;font-display:swap;src:url(fraunces-700.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-weight:600;font-display:swap;src:url(fraunces-600.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:400;font-display:swap;src:url(inter-400.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:600;font-display:swap;src:url(inter-600.woff2) format("woff2")}
 :root{--navy:#16233F;--gold:#C79A45;--gold-dark:#8F6414;--cream:#F5F1E6;--paper:#FBF9F3;--line:#E2DBC8;--ink:#16233F;--muted:#4A5468}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -81,7 +81,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <a class="skip" href="#main">Skip to content</a>
 <header>
 <div class="wrap">
-<a href="./" aria-label="RoanokeTV home"><img src="assets/logo-header.png" alt="RoanokeTV"></a>
+<a href="./" aria-label="RoanokeTV home"><img src="logo-header.png" alt="RoanokeTV"></a>
 <nav aria-label="Main"><a class="nm" href="#watch">Watch</a><a href="#join">Stay in touch</a><a class="nm" href="#about">About</a></nav>
 </div>
 </header>
@@ -94,7 +94,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <div class="player" id="player">
 <video id="video" controls playsinline aria-label="RoanokeTV live stream"></video>
 <div class="off" id="off">
-<img src="assets/apple-touch-icon.png" alt="">
+<img src="apple-touch-icon.png" alt="">
 <div class="k" id="offKicker">Next live show</div>
 <div class="big" id="nextWhen">Loading schedule</div>
 <div class="sub" id="countdown"></div>
@@ -138,7 +138,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </div>
 </footer>
 
-<script src="assets/hls.min.js"></script>
+<script src="hls.min.js"></script>
 <script>
 (function () {
   // ---- Settings you can change ------------------------------------------
